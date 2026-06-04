@@ -1,0 +1,20 @@
+{
+  "name": "reddit-research",
+  "version": "1.0.0",
+  "description": "Read-only Reddit research tool for ExoChef portable grill product development",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node scripts/reddit-listener.mjs"
+  },
+  "keywords": [
+    "reddit",
+    "research",
+    "read-only",
+    "exochef"
+  ],
+  "license": "MIT"
+}
