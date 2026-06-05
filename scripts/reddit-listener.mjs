@@ -14,7 +14,7 @@ const CLIENT_ID = process.env.REDDIT_CLIENT_ID;
 const CLIENT_SECRET = process.env.REDDIT_CLIENT_SECRET;
 
 // User-Agent ต้องระบุชื่อแอป + เวอร์ชัน + บัญชี (แก้ u/your_api_account เป็นบัญชีจริง)
-const USER_AGENT = "exochef-research/1.0 by u/your_api_account";
+const USER_AGENT = "exochef-research/1.0 by u/exochef_research";
 
 const SUBREDDITS = [
   "overlanding",
