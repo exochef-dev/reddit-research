@@ -18,12 +18,11 @@ const USER_AGENT = "exochef-research/1.0 by u/exochef_research";
 
 const SUBREDDITS = [
   "overlanding",
-  "overlandbound",
+  "camping",
   "CampingGear",
-  "CampingandHiking",
-  "GearTrade",
-  "vandwellers",
+  "RVLiving",
   "GoRVing",
+  "vandwellers",
 ];
 
 const KEYWORDS = [
